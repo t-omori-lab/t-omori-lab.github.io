@@ -76,8 +76,8 @@
       "status": "published",
       "publishedAt": null,
       "recordedAt": "2026-11-01T01:58:16.000Z",
-      "updatedAt": "2026-12-06T05:07:52Z",
-      "revision": "R62-20261206T050752Z",
+      "updatedAt": "2026-12-06T05:10:52Z",
+      "revision": "R62-20261206T051052Z",
       "title": "発進時の音声準備と走行中の描画を改善",
       "shortSummary": "発進時の音声準備と走行中の描画を改善しました。",
       "highlights": [
@@ -1287,5 +1287,5 @@
       "recordedAt": "2026-09-15"
     }
   ],
-  "updatedAt": "2026-12-06T05:07:52Z"
+  "updatedAt": "2026-12-06T05:10:52Z"
 }
