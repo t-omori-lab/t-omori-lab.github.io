@@ -1,62 +1,89 @@
 {
   "schema": "public-game-delivery/1",
-  "preparedGameSource": "5adc95adcef2a98ddad3c94f423ca7267ebfe85b",
-  "runtimeSource": "224c295c4ed72870d85545a5b55258c7d8e0a21b",
-  "preparedGamePayload": "8f15b917c1bddcf256bdfb5a3b3fb1bd40657480d2b06d00424e08b351c2eeb7",
-  "previousPreparedGamePayload": "c24314bb15641204cf25e60195b762b0dd13a3b0d48beca5041acf4cc5b2615a",
+  "preparedGameSource": "dff011aa2a3ecaf408dbee546d8cae5902b6f4e9",
+  "runtimeSource": "493f33e7068ee00a17016ae059eef3bdfd5aa1c6",
+  "preparedGamePayload": "804ed976ac8b92cf78d7195965b50bf585fb4c1c9e317da026be82626ab3ce22",
+  "previousPreparedGamePayload": "8f15b917c1bddcf256bdfb5a3b3fb1bd40657480d2b06d00424e08b351c2eeb7",
   "previousGameRelease": {
     "label": "R62",
     "recordedAt": "2026-10-24T14:46:00.000Z",
     "publishedAt": "2026-10-25T00:44:21.000Z",
     "status": "published",
-    "updatedAt": "2026-11-26T12:03:22Z",
-    "revision": "R62-20261126T120322Z",
+    "updatedAt": "2026-11-26T12:06:46Z",
+    "revision": "R62-20261126T120646Z",
     "updateSummary": "スタート演出中に表示されていた不要な「点灯を中止」ボタンを削除しました。"
   },
   "metadataPublishedAt": "2026-10-25T00:44:21.000Z",
   "releaseLabel": "R62",
-  "parentGamePayload": "c3d0567ab9e4822d255b01796260c4f5e9d777ad529b7d3fb71c7c337b95c45a",
-  "baselineCommit": "6386632591f7b82a5ca3427a8961440fcbf6d3ae",
+  "parentGamePayload": "8767af6a9df0b30b09a9e55ae0f05edc12b52a3fd74aa5f898865536c779434c",
+  "baselineCommit": "a67e2b4dd513077da0b81f66cc8ec688ba38e4f5",
   "publication": true,
   "publicationAuthorized": true,
   "approvedOwnerPacket": {
-    "path": "work/frontdesk-requests/r62-hide-checker-cancel-20261126/deploy-solo/START_RECEIPT.json",
-    "sha256": "ab864a23c07e3bc6be7475f033fd1a6099fcd86d92b40bbd3efff8d1db66a7e6"
+    "path": "work/frontdesk-requests/r62-muse-v2-release-preparation-20261206/safari-launch-clock-20261206/deploy-solo/START_RECEIPT.json",
+    "sha256": "53d10fe7413c7e00366c6f78189eccbc9bb7f214f163833649821604ace6aa34"
   },
-  "metadataOnlyChild": true,
+  "metadataOnlyChild": false,
   "nativeAcceptance": {
-    "enginePayload": "c3d0567ab9e4822d255b01796260c4f5e9d777ad529b7d3fb71c7c337b95c45a",
-    "receiptSHA256": "ab864a23c07e3bc6be7475f033fd1a6099fcd86d92b40bbd3efff8d1db66a7e6",
+    "enginePayload": "8767af6a9df0b30b09a9e55ae0f05edc12b52a3fd74aa5f898865536c779434c",
+    "receiptSHA256": "53d10fe7413c7e00366c6f78189eccbc9bb7f214f163833649821604ace6aa34",
     "kind": "owner-native-verification-after-publication",
     "newDeviceTests": false,
     "actualNativeAccepted": false,
-    "nativeLimits": "Physical iPhone 16 Pro fps, appearance and HDR remain unverified."
+    "nativeLimits": "Owner Safari diagnostic reported audible running state and HDR in one run; full native regression is unverified."
   },
   "syntheticFixture": false,
   "forwardImmutableCacheRetained": true,
   "compatibilityReason": "Retain existing immutable hashed files for clients already loading earlier Pages builds; no extra active asset or model download is introduced.",
-  "sourceSelection": "Remove the unnecessary stop-lighting control from the launch presentation and corresponding Gateway updates.",
+  "sourceSelection": "Prepare launch audio, provide retry and silent recovery, and reduce rendering cost and corresponding Gateway updates.",
   "flightTextFrameLengthsVerified": true,
+  "publicationTransaction": {
+    "schema": 1,
+    "mode": "feature-with-required-receipt-finalization",
+    "finalizationRequired": true,
+    "repository": "t-omori-lab/t-omori-lab.github.io",
+    "ref": "refs/heads/main",
+    "baseCommit": "a67e2b4dd513077da0b81f66cc8ec688ba38e4f5",
+    "rollbackTree": "d44904f8c453b02626d7d32423e7d7dd88eb2c95",
+    "rollbackMode": "normal-child-restoring-exact-preimage-tree",
+    "expiresAt": "2026-12-06T05:22:52Z",
+    "previousSuccessfulReceipt": {
+      "schema": 1,
+      "state": "success",
+      "environment": "github-pages",
+      "featureCommit": "6386632591f7b82a5ca3427a8961440fcbf6d3ae",
+      "deploymentId": 8084675845,
+      "statusId": 23222373627,
+      "deployedAt": "2026-11-26T12:06:46Z",
+      "approvedSummary": "スタート演出中に表示されていた不要な「点灯を中止」ボタンを削除しました。",
+      "approvedTitle": "市松演出中の不要なボタンを削除",
+      "approvedHighlights": [
+        "市松の点灯と同じタイミングで曲が始まります。",
+        "スタートと再走の両方で、点灯中止ボタンが出なくなりました。"
+      ],
+      "run": {
+        "id": 45816315090,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      "actualProviderEvidenceSHA256": "92abac8374821227e8b49f10cba99eaeea100289ad05d92f100df4f390a6ca13"
+    }
+  },
   "latestUpdateDeployment": {
     "schema": 1,
-    "state": "success",
+    "state": "awaiting-feature-success",
     "environment": "github-pages",
-    "featureCommit": "6386632591f7b82a5ca3427a8961440fcbf6d3ae",
-    "deploymentId": 8084675845,
-    "statusId": 23222373627,
-    "deployedAt": "2026-11-26T12:06:46Z",
-    "approvedSummary": "スタート演出中に表示されていた不要な「点灯を中止」ボタンを削除しました。",
-    "approvedTitle": "市松演出中の不要なボタンを削除",
+    "deploymentId": null,
+    "statusId": null,
+    "runtimeSource": "493f33e7068ee00a17016ae059eef3bdfd5aa1c6",
+    "enginePayload": "8767af6a9df0b30b09a9e55ae0f05edc12b52a3fd74aa5f898865536c779434c",
+    "plannedAt": "2026-12-06T05:07:52Z",
+    "approvedSummary": "発進時の音声準備と走行中の描画を改善しました。",
+    "approvedTitle": "発進時の音声準備と走行中の描画を改善",
     "approvedHighlights": [
-      "市松の点灯と同じタイミングで曲が始まります。",
-      "スタートと再走の両方で、点灯中止ボタンが出なくなりました。"
-    ],
-    "run": {
-      "id": 45816315090,
-      "status": "completed",
-      "conclusion": "success"
-    },
-    "actualProviderEvidenceSHA256": "92abac8374821227e8b49f10cba99eaeea100289ad05d92f100df4f390a6ca13"
+      "発進できないときに音ありで再試行、または音なしで開始できます。",
+      "走行序盤や高速区間の描画を改善しました。"
+    ]
   },
   "files": [
     {
@@ -71,13 +98,13 @@
     },
     {
       "path": "__next.__PAGE__.txt",
-      "bytes": 4205,
-      "sha256": "d298a3d6c7c91c671613498530f9766644e1579d24bb8b0e2a44c1ac0fc82323"
+      "bytes": 4166,
+      "sha256": "b0e6c17dda79d3db3347b04575509bfd726a27bcf2e29ccc1cae08c80ac33ae3"
     },
     {
       "path": "__next._full.txt",
-      "bytes": 9210,
-      "sha256": "6fc4ee1f732a513d15445163baedfb6ae5185ea23623c31073a93818701f0078"
+      "bytes": 9171,
+      "sha256": "46b4103d90778cc08ed9fb2d129ffed42a4736b0a0eae458acc916d66e52ff84"
     },
     {
       "path": "__next._head.txt",
@@ -393,6 +420,11 @@
       "path": "_next/static/chunks/gateway-update-3a512624c0c83cde.js",
       "bytes": 17137,
       "sha256": "3a512624c0c83cde0079cecb311913ef439c4c67173d9303915c6228dc07a59d"
+    },
+    {
+      "path": "_next/static/chunks/gateway-update-3cdaf1e9d24f3ae7.js",
+      "bytes": 17883,
+      "sha256": "3cdaf1e9d24f3ae7d941f95bb72f96961c0c3080b06876e5cccc7de7c657dfc9"
     },
     {
       "path": "_next/static/chunks/gateway-update-4abfc1446c39b069.js",
@@ -1910,6 +1942,11 @@
       "sha256": "4c79d1c33c7caa215639f84b00cd384dfd078a2c94123fb30f9879f7b2b07e1e"
     },
     {
+      "path": "illumi-drive/assets/durable-transport-CM0_zISs-release-70bd47712ae7.js",
+      "bytes": 91,
+      "sha256": "d31488f1c1631aec88c58e101e475b1c7ce21390164ddbf7a2b2eda6ff841518"
+    },
+    {
       "path": "illumi-drive/assets/durable-transport-CVhIdGoE-release-10b4bbc154b6.js",
       "bytes": 91,
       "sha256": "ef16f5d38ed7b1b52d341ccd89bf0e41038bc110d67333efaace64b896b3ef85"
@@ -2320,6 +2357,11 @@
       "sha256": "7592356c02af1293261abe4c7869af4cd2b58e3ff5beebd7a44196a82380bba2"
     },
     {
+      "path": "illumi-drive/assets/pages-Dic4gKEP-release-70bd47712ae7.js",
+      "bytes": 5119,
+      "sha256": "e859d052a81e3f7587e6c8e3c04a7e7581d165996aeecac2a72f9dfd068c9f18"
+    },
+    {
       "path": "illumi-drive/assets/pages-DnGT-Ha1-release-a0462c6b22b1.js",
       "bytes": 5119,
       "sha256": "6c20a96daa8c5ce5c97f31668da6b869ab0b867f7ced9567af019451a48bf062"
@@ -2505,6 +2547,11 @@
       "sha256": "d914d80a12495e0da53a91481b164268350e0b11bb83eb7c4eb4135e5a3f221d"
     },
     {
+      "path": "illumi-drive/assets/pages-app-C7p6lIHE.css",
+      "bytes": 511658,
+      "sha256": "3bf696336d0bf73e03cad45078bdc0b0e68320aff005e02e7b319ceee4b79867"
+    },
+    {
       "path": "illumi-drive/assets/pages-app-CR-A7EFG.css",
       "bytes": 505494,
       "sha256": "40c0405eac402271bfdccf7f3c055d36712bef28d76117b453aa46bd81e59756"
@@ -2608,6 +2655,11 @@
       "path": "illumi-drive/assets/pages-app-Dbzr9r9H-release-d84fe8c6a403.js",
       "bytes": 697627,
       "sha256": "9a21898f769bac7000dab5a3c145333c3f648bd090222f0fd78b360ae8c1a66e"
+    },
+    {
+      "path": "illumi-drive/assets/pages-app-DfjE7WDK-release-70bd47712ae7.js",
+      "bytes": 733191,
+      "sha256": "af22092c5e4e95aad40b1e25d10a969b932a1c99de7bb0dac091a487c2b64be5"
     },
     {
       "path": "illumi-drive/assets/pages-app-DnYlgkCV.js",
@@ -2930,6 +2982,11 @@
       "sha256": "d43bc791f49a2341f59b553f5325cf427daedf7502ee0159173145325f1a5c62"
     },
     {
+      "path": "illumi-drive/assets/renderer-D5zFsNRT-release-70bd47712ae7.js",
+      "bytes": 4981373,
+      "sha256": "24242fe7e6859ee39559e4b5f093c6445c0655581bed47967f43daf5ddcd2b8a"
+    },
+    {
       "path": "illumi-drive/assets/renderer-D8HWjPGZ.js",
       "bytes": 1048105,
       "sha256": "46a7f9269fee4c97a2ba5261775965e003a91f9440157c95e6f19d83b9b78f17"
@@ -3218,6 +3275,11 @@
       "path": "illumi-drive/assets/startup-progress-DFvFBe6N-release-dd1be91d3f8c.js",
       "bytes": 93128,
       "sha256": "ce4890642ba71e54ab3c718fae64d05731eb33fb45f7340ecd585e39fcc18a3f"
+    },
+    {
+      "path": "illumi-drive/assets/startup-progress-DNKewt1F-release-70bd47712ae7.js",
+      "bytes": 93381,
+      "sha256": "3add34600024c25ac6ec6e0e201fd6a18c4b1f894ee1a4a762c9c387fa2c1806"
     },
     {
       "path": "illumi-drive/assets/startup-progress-DTKPuBlQ-release-a1b6a58b143b.js",
@@ -3616,8 +3678,8 @@
     },
     {
       "path": "illumi-drive/index.html",
-      "bytes": 16563,
-      "sha256": "2adfea3e3b88d414772a04762045f31997c67aec3caff2163553076614e9b3b3"
+      "bytes": 16669,
+      "sha256": "dc8acc34d5213d14542b8c496ad18ddba06a6031b7163018682e297be1426e6a"
     },
     {
       "path": "illumi-drive/licenses/astronomy-engine.txt",
@@ -3670,6 +3732,11 @@
       "sha256": "feaccc47d7a78a27395062c3415fc0feca3275ec5e4e0188980ab9003524d31e"
     },
     {
+      "path": "illumi-drive/models/rear-r62-direct-v1-9d6f7d37786b.glb",
+      "bytes": 1111732,
+      "sha256": "9d6f7d37786b0ad4ce88fd61830c4e2ef48637a273d47d1b8aea1a6b8e321044"
+    },
+    {
       "path": "illumi-drive/models/startup-static-v1-389c8d60a21f.bin",
       "bytes": 8354047,
       "sha256": "5d1c48e8c4f9b19375bb387e5918701a65eb3351b596dffadd3b5f07e796f8ee"
@@ -3691,13 +3758,13 @@
     },
     {
       "path": "illumi-drive/pages.html",
-      "bytes": 16563,
-      "sha256": "2adfea3e3b88d414772a04762045f31997c67aec3caff2163553076614e9b3b3"
+      "bytes": 16669,
+      "sha256": "dc8acc34d5213d14542b8c496ad18ddba06a6031b7163018682e297be1426e6a"
     },
     {
       "path": "illumi-drive/release.json",
-      "bytes": 343,
-      "sha256": "cb9c4b98164076d2cbe7e8e7e397461d77e9bb5c9e847413c96aa756f767309e"
+      "bytes": 304,
+      "sha256": "775c21b22652f8901cffddb823d7b295cd183dd10b8cccb33b64cdb5e5a0e69e"
     },
     {
       "path": "illumi-drive/textures/glass/arch-local-reflection.png",
@@ -3706,8 +3773,8 @@
     },
     {
       "path": "illumi-drive/update-history.json",
-      "bytes": 89766,
-      "sha256": "8837a20e610e4ab1e82d8eff418b83ca73c94febc11d6ecd7e8d01d34cc5152c"
+      "bytes": 89889,
+      "sha256": "d404d3fa0aeaa8248fc79b4159746462420001b4377ed25b748aa65c7d9aebc0"
     },
     {
       "path": "illumi-drive-early-20260915/archive-preview.jpg",
@@ -4191,13 +4258,13 @@
     },
     {
       "path": "index.html",
-      "bytes": 33224,
-      "sha256": "cd67d10f84d0f8e209299fbc6703cd8d970cae486345edeeaeb8a546b537a2f4"
+      "bytes": 33107,
+      "sha256": "28b3cc2f37655c5d5ee982c3803b9958658b21152c98790b07fa585398a26b5f"
     },
     {
       "path": "index.txt",
-      "bytes": 9210,
-      "sha256": "6fc4ee1f732a513d15445163baedfb6ae5185ea23623c31073a93818701f0078"
+      "bytes": 9171,
+      "sha256": "46b4103d90778cc08ed9fb2d129ffed42a4736b0a0eae458acc916d66e52ff84"
     },
     {
       "path": "migaq/_headers",
@@ -4895,6 +4962,6 @@
       "sha256": "9fc5e2b3c7f5669ad2d24071cffcf60f993416a48b6d5c9bd6e4219474acf52c"
     }
   ],
-  "deliveryFileCount": 967,
-  "deliveryRawBytes": 767484164
+  "deliveryFileCount": 975,
+  "deliveryRawBytes": 774938654
 }
