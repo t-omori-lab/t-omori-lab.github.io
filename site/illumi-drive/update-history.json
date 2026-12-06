@@ -76,8 +76,8 @@
       "status": "published",
       "publishedAt": null,
       "recordedAt": "2026-11-01T01:58:16.000Z",
-      "updatedAt": "2026-12-06T08:12:52Z",
-      "revision": "R62-20261206T081252Z",
+      "updatedAt": "2026-12-06T08:15:31Z",
+      "revision": "R62-20261206T081531Z",
       "title": "発進時のBGM再生を修正",
       "shortSummary": "市松の点灯に合わせてBGMが一度だけ始まるように修正。",
       "highlights": [
@@ -1289,5 +1289,5 @@
       "recordedAt": "2026-09-15"
     }
   ],
-  "updatedAt": "2026-12-06T08:12:52Z"
+  "updatedAt": "2026-12-06T08:15:31Z"
 }

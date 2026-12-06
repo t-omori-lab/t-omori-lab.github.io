@@ -1,29 +1,29 @@
 {
   "schema": "public-game-delivery/1",
-  "preparedGameSource": "648c744aba69631be9d2592b43427f1de43ba61e",
+  "preparedGameSource": "fe1c392bbc5b06f5285b13839ebdc8df3749a16d",
   "runtimeSource": "ab581c3c443dd9fd0459b71f3d83726261805b9e",
-  "preparedGamePayload": "c6a91a265168a2a4551296c45dbb3b0a21f290056d58049196c14d94706bfa5b",
-  "previousPreparedGamePayload": "b08cd8bfd89ac42c2250af84a63470bdc0e900d6b44dc83b66580bcd176c6a2b",
+  "preparedGamePayload": "87d102f6e390b0d2855cca4604951fe5a04754f6a47937817e08e98698120a16",
+  "previousPreparedGamePayload": "c6a91a265168a2a4551296c45dbb3b0a21f290056d58049196c14d94706bfa5b",
   "previousGameRelease": {
     "label": "R62",
     "recordedAt": "2026-10-24T14:46:00.000Z",
     "publishedAt": "2026-10-25T00:44:21.000Z",
     "status": "published",
-    "updatedAt": "2026-12-06T07:47:02Z",
-    "revision": "R62-20261206T074702Z",
-    "updateSummary": "対応ブラウザで初回ロードを軽量化。"
+    "updatedAt": "2026-12-06T08:12:52Z",
+    "revision": "R62-20261206T081252Z",
+    "updateSummary": "市松の点灯に合わせてBGMが一度だけ始まるように修正。"
   },
   "metadataPublishedAt": "2026-10-25T00:44:21.000Z",
   "releaseLabel": "R62",
   "parentGamePayload": "08674961d5e17c5f299fb61f843bbbbf2843fdc1897f8f113f2feb487e14e30d",
-  "baselineCommit": "1242bdd3881aed37508a1ad2f819eb030c5a0a6e",
+  "baselineCommit": "05b9c2acde0c8d6105bd4f98b915afdb67edcbdc",
   "publication": true,
   "publicationAuthorized": true,
   "approvedOwnerPacket": {
     "path": "work/frontdesk-requests/r62-bgm-single-checker-20261206/deploy-solo/START_RECEIPT.json",
     "sha256": "636de235575834e7b73e0781510934a34918deb992506022e5ebdf6682cef17c"
   },
-  "metadataOnlyChild": false,
+  "metadataOnlyChild": true,
   "nativeAcceptance": {
     "enginePayload": "08674961d5e17c5f299fb61f843bbbbf2843fdc1897f8f113f2feb487e14e30d",
     "receiptSHA256": "636de235575834e7b73e0781510934a34918deb992506022e5ebdf6682cef17c",
@@ -37,51 +37,25 @@
   "compatibilityReason": "Retain existing immutable hashed files for clients already loading earlier Pages builds; no extra active asset or model download is introduced.",
   "sourceSelection": "Single BGM onset at checker illumination in initial launch and Retry, and matching Gateway release text.",
   "flightTextFrameLengthsVerified": true,
-  "publicationTransaction": {
-    "schema": 1,
-    "mode": "feature-with-required-receipt-finalization",
-    "finalizationRequired": true,
-    "repository": "t-omori-lab/t-omori-lab.github.io",
-    "ref": "refs/heads/main",
-    "baseCommit": "1242bdd3881aed37508a1ad2f819eb030c5a0a6e",
-    "rollbackTree": "c5a7d736919ec9fcda3b486f93949afa1259f0fa",
-    "rollbackMode": "normal-child-restoring-exact-preimage-tree",
-    "expiresAt": "2026-12-06T08:27:52Z",
-    "previousSuccessfulReceipt": {
-      "schema": 1,
-      "state": "success",
-      "environment": "github-pages",
-      "featureCommit": "983927793099d343ceea9acface02ff264a064f2",
-      "deploymentId": 8322704504,
-      "statusId": 24071382301,
-      "deployedAt": "2026-12-06T07:47:02Z",
-      "approvedSummary": "対応ブラウザで初回ロードを軽量化。",
-      "approvedTitle": "初回ロードの転送量を削減",
-      "approvedHighlights": [
-        "起動データと車体の転送量を削減"
-      ],
-      "run": {
-        "id": 47624444665,
-        "status": "completed",
-        "conclusion": "success"
-      },
-      "actualProviderEvidenceSHA256": "283fcae5b3c681159d397010e4561a8e10f28092e684e35e54be2162fdf587ae"
-    }
-  },
   "latestUpdateDeployment": {
     "schema": 1,
-    "state": "awaiting-feature-success",
+    "state": "success",
     "environment": "github-pages",
-    "deploymentId": null,
-    "statusId": null,
-    "runtimeSource": "ab581c3c443dd9fd0459b71f3d83726261805b9e",
-    "enginePayload": "08674961d5e17c5f299fb61f843bbbbf2843fdc1897f8f113f2feb487e14e30d",
-    "plannedAt": "2026-12-06T08:12:52Z",
+    "featureCommit": "05b9c2acde0c8d6105bd4f98b915afdb67edcbdc",
+    "deploymentId": 8323005555,
+    "statusId": 24072367056,
+    "deployedAt": "2026-12-06T08:15:31Z",
     "approvedSummary": "市松の点灯に合わせてBGMが一度だけ始まるように修正。",
     "approvedTitle": "発進時のBGM再生を修正",
     "approvedHighlights": [
       "初回と再走で、暗転が明けて市松が点灯したときにBGMが一度だけ始まります。"
-    ]
+    ],
+    "run": {
+      "id": 47626799314,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "actualProviderEvidenceSHA256": "644ec7d899c1603aa0fdeca6656ab582400bd8c15e83f1a1ef90fc30e921b520"
   },
   "files": [
     {
@@ -97,12 +71,12 @@
     {
       "path": "__next.__PAGE__.txt",
       "bytes": 4172,
-      "sha256": "3df392eb92e8e946a4acf0aa278397b15d0d820272890632752d41f851d5d818"
+      "sha256": "4700c19c6a801a6114db30f1e882105c6704959c7cc3356a0b1a146001b5d4cf"
     },
     {
       "path": "__next._full.txt",
       "bytes": 9177,
-      "sha256": "d209611e9824d6d867df03c8cd909ba5c57ac374acfd2b7d841fc3799b824a6f"
+      "sha256": "8c6441004c0596504e5f52da741615a64061f3fda28e833054e83591e97c355b"
     },
     {
       "path": "__next._head.txt",
@@ -393,6 +367,11 @@
       "path": "_next/static/chunks/gateway-update-16f7abad357b5ccf.js",
       "bytes": 17103,
       "sha256": "16f7abad357b5ccf29ef17e095bcefa3b02397986466c21e402a4c2d138f732d"
+    },
+    {
+      "path": "_next/static/chunks/gateway-update-172c7cf92510a761.js",
+      "bytes": 17889,
+      "sha256": "172c7cf92510a7618d3ae33e024e1dc074d65d0531673ccb11d7fdce8f86c870"
     },
     {
       "path": "_next/static/chunks/gateway-update-1ec58a1d3d1d78ba.js",
@@ -1995,6 +1974,11 @@
       "sha256": "ec38175c99c3952a5548f31286a922780ae0d59fdb1e4e70583ed60d615a098a"
     },
     {
+      "path": "illumi-drive/assets/durable-transport-ChYn5MZ6-release-1adb01a3bb03.js",
+      "bytes": 91,
+      "sha256": "b3d0f60c4222f32e14b8e9f4bcd08942265bafbc571860f1f9d47e3c6c79277d"
+    },
+    {
       "path": "illumi-drive/assets/durable-transport-ChYn5MZ6-release-49b80f1bdcec.js",
       "bytes": 91,
       "sha256": "7528065adefcda1bf3df845213e530df77732622597f694df06088d5212b4eb0"
@@ -2213,6 +2197,11 @@
       "path": "illumi-drive/assets/pages-7i25VduI.js",
       "bytes": 676026,
       "sha256": "8925992e8dbde93dc21bf27f542f99ea4951300ea0a7f55c20c2355381fd744d"
+    },
+    {
+      "path": "illumi-drive/assets/pages-ArEegAW8-release-1adb01a3bb03.js",
+      "bytes": 5119,
+      "sha256": "d7c5e7b8c9ae87ffd9c812cc1d003ce9ea09138c9cc63a8a35e7f6b144b8193a"
     },
     {
       "path": "illumi-drive/assets/pages-ArEegAW8-release-49b80f1bdcec.js",
@@ -2623,6 +2612,11 @@
       "path": "illumi-drive/assets/pages-app-Bih16q1d-release-f45464a03b35.js",
       "bytes": 688802,
       "sha256": "055044ca7f773caad7e47145384512f398b4e0161064cf4774c024d03f7b9868"
+    },
+    {
+      "path": "illumi-drive/assets/pages-app-C0sQAwte-release-1adb01a3bb03.js",
+      "bytes": 734163,
+      "sha256": "c19345b0fcea8b40c8a8122c5ab30875315e55af10c9bdd700db67de41acefce"
     },
     {
       "path": "illumi-drive/assets/pages-app-C0sQAwte-release-49b80f1bdcec.js",
@@ -3150,6 +3144,11 @@
       "sha256": "5ae7a5324df3b6aa2da862baa9c030a48914a129eaf1bdbae0e70615b3e290e4"
     },
     {
+      "path": "illumi-drive/assets/renderer-DmCfnKaX-release-1adb01a3bb03.js",
+      "bytes": 4981639,
+      "sha256": "5007cfe3134d15e5fed65debc333042f7cb7ace07623998d57edc0ba29a53a0f"
+    },
+    {
       "path": "illumi-drive/assets/renderer-DmCfnKaX-release-49b80f1bdcec.js",
       "bytes": 4981639,
       "sha256": "40212a375bbaab5c5573365221aeea0ecb759641032a655068848580f6300ea6"
@@ -3368,6 +3367,11 @@
       "path": "illumi-drive/assets/startup-progress-BhNorhXz-release-cb7e30da48bd.js",
       "bytes": 93128,
       "sha256": "3f26823980b211cb1128d2ee085544aa5483609c18bf03a030571b8a04b6089d"
+    },
+    {
+      "path": "illumi-drive/assets/startup-progress-BliC0JWz-release-1adb01a3bb03.js",
+      "bytes": 93219,
+      "sha256": "1ea85afb43d7cb19a9acad34bc4c221a85c29ca973e5a7d313b2cf531b9ee67d"
     },
     {
       "path": "illumi-drive/assets/startup-progress-BliC0JWz-release-49b80f1bdcec.js",
@@ -3867,7 +3871,7 @@
     {
       "path": "illumi-drive/index.html",
       "bytes": 17083,
-      "sha256": "7cce9f57732b15ee577b86eb5f2278beb0fd7c68982b0795ba629ed949911267"
+      "sha256": "374e6fb60fda44c5a55ed97533928320bfaa4dbdccc81cb8d61bc420bbc46dc6"
     },
     {
       "path": "illumi-drive/licenses/astronomy-engine.txt",
@@ -3947,12 +3951,12 @@
     {
       "path": "illumi-drive/pages.html",
       "bytes": 17083,
-      "sha256": "7cce9f57732b15ee577b86eb5f2278beb0fd7c68982b0795ba629ed949911267"
+      "sha256": "374e6fb60fda44c5a55ed97533928320bfaa4dbdccc81cb8d61bc420bbc46dc6"
     },
     {
       "path": "illumi-drive/release.json",
       "bytes": 310,
-      "sha256": "a67d780fe3f46ddbe48243581f5386a4f4f8ddb9cb8fb4dc6702236986ff10cf"
+      "sha256": "37bb208a7ab67ed180929f9b1c3b648e75558166801fbb130e92b148c76708ed"
     },
     {
       "path": "illumi-drive/textures/glass/arch-local-reflection.png",
@@ -3962,7 +3966,7 @@
     {
       "path": "illumi-drive/update-history.json",
       "bytes": 90278,
-      "sha256": "6b1675ab270a117b0e37a678a2cc64acb097e83112402e9fccdaa9e197dea79f"
+      "sha256": "f08002e7458a25476d08332b478206decc4df260a1e67def25fc957ce4538127"
     },
     {
       "path": "illumi-drive-early-20260915/archive-preview.jpg",
@@ -4447,12 +4451,12 @@
     {
       "path": "index.html",
       "bytes": 33125,
-      "sha256": "ee64ac33cb70f5c21bce26da90012a8a95d60d56aaadc65da4a9f879df0901c2"
+      "sha256": "c28bbc9d24eda5e18de6326a0fcfab19edcd6e2589430021d2f6607106a6447e"
     },
     {
       "path": "index.txt",
       "bytes": 9177,
-      "sha256": "d209611e9824d6d867df03c8cd909ba5c57ac374acfd2b7d841fc3799b824a6f"
+      "sha256": "8c6441004c0596504e5f52da741615a64061f3fda28e833054e83591e97c355b"
     },
     {
       "path": "migaq/_headers",
@@ -5150,6 +5154,6 @@
       "sha256": "9fc5e2b3c7f5669ad2d24071cffcf60f993416a48b6d5c9bd6e4219474acf52c"
     }
   ],
-  "deliveryFileCount": 1013,
-  "deliveryRawBytes": 817812711
+  "deliveryFileCount": 1019,
+  "deliveryRawBytes": 823644831
 }
