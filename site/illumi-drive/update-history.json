@@ -76,8 +76,8 @@
       "status": "published",
       "publishedAt": null,
       "recordedAt": "2026-11-01T01:58:16.000Z",
-      "updatedAt": "2026-12-06T09:59:32Z",
-      "revision": "R62-20261206T095932Z",
+      "updatedAt": "2026-12-06T10:01:25Z",
+      "revision": "R62-20261206T100125Z",
       "title": "タイトル画面のBGM試聴を修正",
       "shortSummary": "タイトル画面で選んだ曲をその場で試聴できるよう修正。",
       "highlights": [
@@ -1292,5 +1292,5 @@
       "recordedAt": "2026-09-15"
     }
   ],
-  "updatedAt": "2026-12-06T09:59:32Z"
+  "updatedAt": "2026-12-06T10:01:25Z"
 }
