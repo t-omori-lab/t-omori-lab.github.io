@@ -1,32 +1,32 @@
 {
   "schema": "public-game-delivery/1",
-  "preparedGameSource": "f6f82a9405648b605adfc586190b1aa56e13c228",
-  "runtimeSource": "ed3067dee829299b79a9aaee77f0c5c46b30257a",
-  "preparedGamePayload": "2734bfb54a6b468480f07d035c2b1abff1aecea427d95c299aa4df43949569d3",
-  "previousPreparedGamePayload": "245975e80a67aee5b0b1858dfd742c6982f56a16ef74e618a0ca1075e384b7eb",
+  "preparedGameSource": "45f053e70c8ebc0c91f5ae55ac3882d28078d695",
+  "runtimeSource": "9ed4e762744f950513e0afcd3dfd9a647616a0c5",
+  "preparedGamePayload": "742852c8e94507e0725963a56e3cb126587a6c47636b4ee671c93f9461d16cfe",
+  "previousPreparedGamePayload": "2734bfb54a6b468480f07d035c2b1abff1aecea427d95c299aa4df43949569d3",
   "previousGameRelease": {
     "label": "R62",
     "recordedAt": "2026-10-24T14:46:00.000Z",
     "publishedAt": "2026-10-25T00:44:21.000Z",
     "status": "published",
-    "updatedAt": "2026-12-06T08:49:14Z",
-    "revision": "R62-20261206T084914Z",
+    "updatedAt": "2026-12-06T08:51:29Z",
+    "revision": "R62-20261206T085129Z",
     "updateSummary": "再走時の暗転中に前のBGMが残る問題を修正。"
   },
   "metadataPublishedAt": "2026-10-25T00:44:21.000Z",
   "releaseLabel": "R62",
-  "parentGamePayload": "a147211e56f42276e5e7325585272e6ab6f7cf69d3077b2cabc7e64d4fc3e8a8",
-  "baselineCommit": "725698df33b9f7c094c3568df76fdb6a14608fe1",
+  "parentGamePayload": "ad515069888b4e0053066f231bec7ac6be44a7cb7665d0412cbdc1d08f88c6b2",
+  "baselineCommit": "93a852c435184ed6e62535a17ca43736bb185211",
   "publication": true,
   "publicationAuthorized": true,
   "approvedOwnerPacket": {
-    "path": "work/frontdesk-requests/r62-run-again-bgm-20261206/deploy-solo/START_RECEIPT.json",
-    "sha256": "74fb411eb7e8c06f8d1d828b73a2267193e6949b30c4102246cffbc915f550c2"
+    "path": "work/frontdesk-requests/r62-run-again-true-rewind-20261206/deploy-solo/START_RECEIPT.json",
+    "sha256": "accb07cd5420ee177c393855ec980ea5b0d796cb77336b0458919a4261c0b295"
   },
-  "metadataOnlyChild": true,
+  "metadataOnlyChild": false,
   "nativeAcceptance": {
-    "enginePayload": "a147211e56f42276e5e7325585272e6ab6f7cf69d3077b2cabc7e64d4fc3e8a8",
-    "receiptSHA256": "74fb411eb7e8c06f8d1d828b73a2267193e6949b30c4102246cffbc915f550c2",
+    "enginePayload": "ad515069888b4e0053066f231bec7ac6be44a7cb7665d0412cbdc1d08f88c6b2",
+    "receiptSHA256": "accb07cd5420ee177c393855ec980ea5b0d796cb77336b0458919a4261c0b295",
     "kind": "owner-native-verification-after-publication",
     "newDeviceTests": false,
     "actualNativeAccepted": false,
@@ -35,27 +35,53 @@
   "syntheticFixture": false,
   "forwardImmutableCacheRetained": true,
   "compatibilityReason": "Retain existing immutable hashed files for clients already loading earlier Pages builds; no extra active asset or model download is introduced.",
-  "sourceSelection": "Retire previous BGM before the RUN AGAIN cover and retain a single checker cue, and matching Gateway release text.",
+  "sourceSelection": "Confirm native audio starts from the beginning exactly once at checker illumination, and matching Gateway release text.",
   "flightTextFrameLengthsVerified": true,
+  "publicationTransaction": {
+    "schema": 1,
+    "mode": "feature-with-required-receipt-finalization",
+    "finalizationRequired": true,
+    "repository": "t-omori-lab/t-omori-lab.github.io",
+    "ref": "refs/heads/main",
+    "baseCommit": "93a852c435184ed6e62535a17ca43736bb185211",
+    "rollbackTree": "523e47037e25f86083003fcb7e2fce5a937617bc",
+    "rollbackMode": "normal-child-restoring-exact-preimage-tree",
+    "expiresAt": "2026-12-06T09:42:11Z",
+    "previousSuccessfulReceipt": {
+      "schema": 1,
+      "state": "success",
+      "environment": "github-pages",
+      "featureCommit": "725698df33b9f7c094c3568df76fdb6a14608fe1",
+      "deploymentId": 8323392500,
+      "statusId": 24073678649,
+      "deployedAt": "2026-12-06T08:51:29Z",
+      "approvedSummary": "再走時の暗転中に前のBGMが残る問題を修正。",
+      "approvedTitle": "再走時のBGMを修正",
+      "approvedHighlights": [
+        "初回も再走も、市松の最初の点灯でBGMが一度だけ始まります。"
+      ],
+      "run": {
+        "id": 47629914189,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      "actualProviderEvidenceSHA256": "fde63ce9c67a372dc7431275a1d23ceeb66ae808f6bc1281902738025d1dcfb0"
+    }
+  },
   "latestUpdateDeployment": {
     "schema": 1,
-    "state": "success",
+    "state": "awaiting-feature-success",
     "environment": "github-pages",
-    "featureCommit": "725698df33b9f7c094c3568df76fdb6a14608fe1",
-    "deploymentId": 8323392500,
-    "statusId": 24073678649,
-    "deployedAt": "2026-12-06T08:51:29Z",
-    "approvedSummary": "再走時の暗転中に前のBGMが残る問題を修正。",
-    "approvedTitle": "再走時のBGMを修正",
+    "deploymentId": null,
+    "statusId": null,
+    "runtimeSource": "9ed4e762744f950513e0afcd3dfd9a647616a0c5",
+    "enginePayload": "ad515069888b4e0053066f231bec7ac6be44a7cb7665d0412cbdc1d08f88c6b2",
+    "plannedAt": "2026-12-06T09:27:11Z",
+    "approvedSummary": "再走でも市松の最初の点灯でBGMが曲頭から一度だけ鳴るよう修正。",
+    "approvedTitle": "再走時のBGMを曲頭から再生",
     "approvedHighlights": [
-      "初回も再走も、市松の最初の点灯でBGMが一度だけ始まります。"
-    ],
-    "run": {
-      "id": 47629914189,
-      "status": "completed",
-      "conclusion": "success"
-    },
-    "actualProviderEvidenceSHA256": "fde63ce9c67a372dc7431275a1d23ceeb66ae808f6bc1281902738025d1dcfb0"
+      "結果画面で流れていた曲の再生位置を引き継がず、初回と同じ演出で始まります。"
+    ]
   },
   "files": [
     {
@@ -70,13 +96,13 @@
     },
     {
       "path": "__next.__PAGE__.txt",
-      "bytes": 4157,
-      "sha256": "2144a9de356e911414803f2e281c773db575f57cc8082512f626efd57d4dd4c3"
+      "bytes": 4187,
+      "sha256": "cdacf59267123c12834f9021c23e9e923e64742c5321121fc010b8da0ef15a21"
     },
     {
       "path": "__next._full.txt",
-      "bytes": 9162,
-      "sha256": "cb7a4720791c3b011d2ab2c218bb06f7ff0d49f6efac16f049b82d9245f87680"
+      "bytes": 9192,
+      "sha256": "1c9780d508987ee272b8767d3aa7e820628fb8891a8c09c4e9c07079e64ac30c"
     },
     {
       "path": "__next._head.txt",
@@ -532,6 +558,11 @@
       "path": "_next/static/chunks/gateway-update-bf5156929ddd0bdf.js",
       "bytes": 17104,
       "sha256": "bf5156929ddd0bdf8190edb37e008efebfb2402cae91b7f21ac8d5b53b5f3cef"
+    },
+    {
+      "path": "_next/static/chunks/gateway-update-bff5215e096d4640.js",
+      "bytes": 17904,
+      "sha256": "bff5215e096d46409610b327adf7540b09e36694169b4b05f5372be68ecf2f63"
     },
     {
       "path": "_next/static/chunks/gateway-update-c0fe156904831dfd.js",
@@ -2104,6 +2135,11 @@
       "sha256": "8aaba8e664265e11297ade739e7fde7daedd867538edd831d066077fad710cad"
     },
     {
+      "path": "illumi-drive/assets/durable-transport-SgNXtNDg-release-b73610705359.js",
+      "bytes": 91,
+      "sha256": "f80d220a590db1202786d73d5de8a68aa068594222be5e7025707cf9c9c9df27"
+    },
+    {
       "path": "illumi-drive/assets/durable-transport-U-1fN09w-release-b5ba27e712e3.js",
       "bytes": 91,
       "sha256": "1ada6e0f9e9202146daa796dda5043c2118980e294d1ecacb6c92173075d4c6f"
@@ -2202,6 +2238,11 @@
       "path": "illumi-drive/assets/pages--_sjzks3-release-af41ab4455b3.js",
       "bytes": 5119,
       "sha256": "dfe9ad94a5d2fe81eb5cd04cc5d0157257a6417bb05ea1cf8e855e3885c8aa0a"
+    },
+    {
+      "path": "illumi-drive/assets/pages-2CD0FEIc-release-b73610705359.js",
+      "bytes": 5119,
+      "sha256": "2326a33b3de510f1d46fd5c319d9676a7285dcb9c0b8e95c01489edb3eab86e5"
     },
     {
       "path": "illumi-drive/assets/pages-6gEYAIbE-release-428bb92c3cc9.js",
@@ -2537,6 +2578,11 @@
       "path": "illumi-drive/assets/pages-app--BQHhYYa-release-7500164142e6.js",
       "bytes": 710723,
       "sha256": "311dbe64ab81f27d64872445a175227fda61903ffa9330752a4a092fc219e02c"
+    },
+    {
+      "path": "illumi-drive/assets/pages-app-6C61HwM7-release-b73610705359.js",
+      "bytes": 735625,
+      "sha256": "7560fd3018d96f906917527f745fb7770ace2c554b2ce763aeff0e9cb422d4b6"
     },
     {
       "path": "illumi-drive/assets/pages-app-76JkZkbn-release-99ea6baed5ab.js",
@@ -3379,6 +3425,11 @@
       "sha256": "fa0106f5fc8943b94e9d25bc85da31980dbb66df9efcbe90ea5dc06d344bef79"
     },
     {
+      "path": "illumi-drive/assets/renderer-uNQ4bOrN-release-b73610705359.js",
+      "bytes": 4981639,
+      "sha256": "35103f518113ca620d9a9c0457d0abceeddf33c5488690cddc4c043d64a46a64"
+    },
+    {
       "path": "illumi-drive/assets/startup-progress-BI_JPSg4-release-7b477c29a5ea.js",
       "bytes": 93128,
       "sha256": "3266d08093b8f200138df04d67afa059ab121cb334e6638a39c1308bb4207027"
@@ -3427,6 +3478,11 @@
       "path": "illumi-drive/assets/startup-progress-BliC0JWz-release-49b80f1bdcec.js",
       "bytes": 93219,
       "sha256": "c3d72a647d5daccaa350e27a9ea4220059d22417bf2af3e112a1899d4806fc0d"
+    },
+    {
+      "path": "illumi-drive/assets/startup-progress-BpoDmqwy-release-b73610705359.js",
+      "bytes": 93219,
+      "sha256": "2c279c3e07492092b238af367704c7a3836255150755d89f2e377ab9e6ed20fe"
     },
     {
       "path": "illumi-drive/assets/startup-progress-C06ReD8I-release-4a9e66033909.js",
@@ -3931,7 +3987,7 @@
     {
       "path": "illumi-drive/index.html",
       "bytes": 17083,
-      "sha256": "c48d1cb24b922c30ad352e641dc843ee4b783b9dc1f91a794f2ce244e28608a9"
+      "sha256": "45d975bfc6e999ecdfe2cae597cfe228555665d40ed53d5990a0d8be3ae79f8e"
     },
     {
       "path": "illumi-drive/licenses/astronomy-engine.txt",
@@ -4011,12 +4067,12 @@
     {
       "path": "illumi-drive/pages.html",
       "bytes": 17083,
-      "sha256": "c48d1cb24b922c30ad352e641dc843ee4b783b9dc1f91a794f2ce244e28608a9"
+      "sha256": "45d975bfc6e999ecdfe2cae597cfe228555665d40ed53d5990a0d8be3ae79f8e"
     },
     {
       "path": "illumi-drive/release.json",
-      "bytes": 295,
-      "sha256": "d77b1337a453a2a65fc7f259d071ebb392849143768530cb782b3492ec4e046a"
+      "bytes": 325,
+      "sha256": "431d786eda30faefa3ebbb653b37287f774ea6511b46dbd49ec3ac3a7975863d"
     },
     {
       "path": "illumi-drive/textures/glass/arch-local-reflection.png",
@@ -4025,8 +4081,8 @@
     },
     {
       "path": "illumi-drive/update-history.json",
-      "bytes": 90365,
-      "sha256": "25fe474e1d1703f011614f68fe005b1b7063dd3f84ee2cad42ae2c93398eaf31"
+      "bytes": 90612,
+      "sha256": "e86255529c31d95c7f48c49a4cb6e170f3ac9fdb23e6d9238d92404f59a782bd"
     },
     {
       "path": "illumi-drive-early-20260915/archive-preview.jpg",
@@ -4510,13 +4566,13 @@
     },
     {
       "path": "index.html",
-      "bytes": 33080,
-      "sha256": "bc1949bfcd2fd33caade92657b6585f869d2094df2a8f96b8a99cc96150a8f68"
+      "bytes": 33170,
+      "sha256": "842e79656004473fd2e47de51007900097f57722e15c4e49842bffd29f59dd51"
     },
     {
       "path": "index.txt",
-      "bytes": 9162,
-      "sha256": "cb7a4720791c3b011d2ab2c218bb06f7ff0d49f6efac16f049b82d9245f87680"
+      "bytes": 9192,
+      "sha256": "1c9780d508987ee272b8767d3aa7e820628fb8891a8c09c4e9c07079e64ac30c"
     },
     {
       "path": "migaq/_headers",
@@ -5214,6 +5270,6 @@
       "sha256": "9fc5e2b3c7f5669ad2d24071cffcf60f993416a48b6d5c9bd6e4219474acf52c"
     }
   ],
-  "deliveryFileCount": 1031,
-  "deliveryRawBytes": 835310215
+  "deliveryFileCount": 1037,
+  "deliveryRawBytes": 841144269
 }

@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "sourceVerified": true,
-  "source": "f6f82a9405648b605adfc586190b1aa56e13c228",
-  "baseSource": "fe1c392bbc5b06f5285b13839ebdc8df3749a16d",
-  "coverageSHA256": "270814ff82c78b3fc24ca61ba869b579d85fb16988377d615e5e964fdeec2649",
-  "historySHA256": "25fe474e1d1703f011614f68fe005b1b7063dd3f84ee2cad42ae2c93398eaf31",
-  "notesInputSHA256": "25fe474e1d1703f011614f68fe005b1b7063dd3f84ee2cad42ae2c93398eaf31",
-  "releaseSHA256": "d77b1337a453a2a65fc7f259d071ebb392849143768530cb782b3492ec4e046a",
+  "source": "45f053e70c8ebc0c91f5ae55ac3882d28078d695",
+  "baseSource": "f6f82a9405648b605adfc586190b1aa56e13c228",
+  "coverageSHA256": "e615527610d475d141543e04d480d84ab608fa678372b731d325673668fb3ced",
+  "historySHA256": "e86255529c31d95c7f48c49a4cb6e170f3ac9fdb23e6d9238d92404f59a782bd",
+  "notesInputSHA256": "e86255529c31d95c7f48c49a4cb6e170f3ac9fdb23e6d9238d92404f59a782bd",
+  "releaseSHA256": "431d786eda30faefa3ebbb653b37287f774ea6511b46dbd49ec3ac3a7975863d",
   "releaseLabel": "R62",
   "expectedReleaseLabel": "R62",
   "baselineReleaseLabel": "R62",
   "allowReleaseIncrement": false,
-  "releaseLabelApprovalSHA256": "914d6f95160b22d88381288f563cc65b3e9ebe00d81e8e84501517c101e0b90d",
+  "releaseLabelApprovalSHA256": "aec430922ae2762044c96a89e1d87dbc3b9f6cf93e7e0e3fc8c4b4c47db1aa24",
   "files": [
     {
       "path": "THIRD_PARTY_NOTICES.txt",
@@ -274,6 +274,11 @@
       "sha256": "8aaba8e664265e11297ade739e7fde7daedd867538edd831d066077fad710cad"
     },
     {
+      "path": "assets/durable-transport-SgNXtNDg-release-b73610705359.js",
+      "bytes": 91,
+      "sha256": "f80d220a590db1202786d73d5de8a68aa068594222be5e7025707cf9c9c9df27"
+    },
+    {
       "path": "assets/durable-transport-U-1fN09w-release-b5ba27e712e3.js",
       "bytes": 91,
       "sha256": "1ada6e0f9e9202146daa796dda5043c2118980e294d1ecacb6c92173075d4c6f"
@@ -372,6 +377,11 @@
       "path": "assets/pages--_sjzks3-release-af41ab4455b3.js",
       "bytes": 5119,
       "sha256": "dfe9ad94a5d2fe81eb5cd04cc5d0157257a6417bb05ea1cf8e855e3885c8aa0a"
+    },
+    {
+      "path": "assets/pages-2CD0FEIc-release-b73610705359.js",
+      "bytes": 5119,
+      "sha256": "2326a33b3de510f1d46fd5c319d9676a7285dcb9c0b8e95c01489edb3eab86e5"
     },
     {
       "path": "assets/pages-6gEYAIbE-release-428bb92c3cc9.js",
@@ -707,6 +717,11 @@
       "path": "assets/pages-app--BQHhYYa-release-7500164142e6.js",
       "bytes": 710723,
       "sha256": "311dbe64ab81f27d64872445a175227fda61903ffa9330752a4a092fc219e02c"
+    },
+    {
+      "path": "assets/pages-app-6C61HwM7-release-b73610705359.js",
+      "bytes": 735625,
+      "sha256": "7560fd3018d96f906917527f745fb7770ace2c554b2ce763aeff0e9cb422d4b6"
     },
     {
       "path": "assets/pages-app-76JkZkbn-release-99ea6baed5ab.js",
@@ -1549,6 +1564,11 @@
       "sha256": "fa0106f5fc8943b94e9d25bc85da31980dbb66df9efcbe90ea5dc06d344bef79"
     },
     {
+      "path": "assets/renderer-uNQ4bOrN-release-b73610705359.js",
+      "bytes": 4981639,
+      "sha256": "35103f518113ca620d9a9c0457d0abceeddf33c5488690cddc4c043d64a46a64"
+    },
+    {
       "path": "assets/startup-progress-BI_JPSg4-release-7b477c29a5ea.js",
       "bytes": 93128,
       "sha256": "3266d08093b8f200138df04d67afa059ab121cb334e6638a39c1308bb4207027"
@@ -1597,6 +1617,11 @@
       "path": "assets/startup-progress-BliC0JWz-release-49b80f1bdcec.js",
       "bytes": 93219,
       "sha256": "c3d72a647d5daccaa350e27a9ea4220059d22417bf2af3e112a1899d4806fc0d"
+    },
+    {
+      "path": "assets/startup-progress-BpoDmqwy-release-b73610705359.js",
+      "bytes": 93219,
+      "sha256": "2c279c3e07492092b238af367704c7a3836255150755d89f2e377ab9e6ed20fe"
     },
     {
       "path": "assets/startup-progress-C06ReD8I-release-4a9e66033909.js",
@@ -2101,7 +2126,7 @@
     {
       "path": "index.html",
       "bytes": 17083,
-      "sha256": "c48d1cb24b922c30ad352e641dc843ee4b783b9dc1f91a794f2ce244e28608a9"
+      "sha256": "45d975bfc6e999ecdfe2cae597cfe228555665d40ed53d5990a0d8be3ae79f8e"
     },
     {
       "path": "licenses/astronomy-engine.txt",
@@ -2181,12 +2206,12 @@
     {
       "path": "pages.html",
       "bytes": 17083,
-      "sha256": "c48d1cb24b922c30ad352e641dc843ee4b783b9dc1f91a794f2ce244e28608a9"
+      "sha256": "45d975bfc6e999ecdfe2cae597cfe228555665d40ed53d5990a0d8be3ae79f8e"
     },
     {
       "path": "release.json",
-      "bytes": 295,
-      "sha256": "d77b1337a453a2a65fc7f259d071ebb392849143768530cb782b3492ec4e046a"
+      "bytes": 325,
+      "sha256": "431d786eda30faefa3ebbb653b37287f774ea6511b46dbd49ec3ac3a7975863d"
     },
     {
       "path": "textures/glass/arch-local-reflection.png",
@@ -2195,11 +2220,11 @@
     },
     {
       "path": "update-history.json",
-      "bytes": 90365,
-      "sha256": "25fe474e1d1703f011614f68fe005b1b7063dd3f84ee2cad42ae2c93398eaf31"
+      "bytes": 90612,
+      "sha256": "e86255529c31d95c7f48c49a4cb6e170f3ac9fdb23e6d9238d92404f59a782bd"
     }
   ],
-  "payloadSHA256": "ecf0d12026562927ec424a031aa9c756e7381854ad239cb99b7e12705d34a098",
+  "payloadSHA256": "0d5d43396c51b3964cd6bc49561dba5f0c30488ef9f6a9bd222c899a6f7e9a4c",
   "semanticReviewRequired": true,
   "machineSemanticProof": false
 }
