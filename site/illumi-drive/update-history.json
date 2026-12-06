@@ -76,8 +76,8 @@
       "status": "published",
       "publishedAt": null,
       "recordedAt": "2026-11-01T01:58:16.000Z",
-      "updatedAt": "2026-12-06T08:49:14Z",
-      "revision": "R62-20261206T084914Z",
+      "updatedAt": "2026-12-06T08:51:29Z",
+      "revision": "R62-20261206T085129Z",
       "title": "再走時のBGMを修正",
       "shortSummary": "再走時の暗転中に前のBGMが残る問題を修正。",
       "highlights": [
@@ -1290,5 +1290,5 @@
       "recordedAt": "2026-09-15"
     }
   ],
-  "updatedAt": "2026-12-06T08:49:14Z"
+  "updatedAt": "2026-12-06T08:51:29Z"
 }
