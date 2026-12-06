@@ -1,29 +1,29 @@
 {
   "schema": "public-game-delivery/1",
-  "preparedGameSource": "903b6dcefe44a0df3eef1f5b98862b64fc4c5ffd",
+  "preparedGameSource": "6d293fc97323fecb45bcdcb6dfbff01e6fde5294",
   "runtimeSource": "17f0f222a1f453a7b72231bbb6cca51d6826ba76",
-  "preparedGamePayload": "526d56790763df91ca33150771a1c4b7cf32e46f42d8b1ec6ba5f080a571f6e9",
-  "previousPreparedGamePayload": "35578f80f155f18aa5bee73c4806f362d20047fa6e2ed219e72c8d5077bf3c46",
+  "preparedGamePayload": "6b43b8be850af162f1b0bd38c381d63078341f2c3f69d9e4cb27b20731654c6d",
+  "previousPreparedGamePayload": "526d56790763df91ca33150771a1c4b7cf32e46f42d8b1ec6ba5f080a571f6e9",
   "previousGameRelease": {
     "label": "R62",
     "recordedAt": "2026-10-24T14:46:00.000Z",
     "publishedAt": "2026-10-25T00:44:21.000Z",
     "status": "published",
-    "updatedAt": "2026-12-06T05:10:52Z",
-    "revision": "R62-20261206T051052Z",
-    "updateSummary": "発進時の音声準備と走行中の描画を改善しました。"
+    "updatedAt": "2026-12-06T06:18:12Z",
+    "revision": "R62-20261206T061812Z",
+    "updateSummary": "スマートフォンの起動・音声を修正し、HDRの画質設定を従来どおりに戻しました。"
   },
   "metadataPublishedAt": "2026-10-25T00:44:21.000Z",
   "releaseLabel": "R62",
   "parentGamePayload": "6dccbb01054e82411f73fb1d0157a9df5f1a2f27db4c33fa9e2e7d8b52e9c079",
-  "baselineCommit": "7b00225a9284c1a1c2f27b0068b6b08e4256e91e",
+  "baselineCommit": "2b74978c9daf2526817869c1c897b0a275e7ef8b",
   "publication": true,
   "publicationAuthorized": true,
   "approvedOwnerPacket": {
     "path": "work/frontdesk-requests/r62-muse-v2-release-preparation-20261206/ios-full-recovery/deploy-solo/START_RECEIPT.json",
     "sha256": "1404359e447ef784c1d36fe4b5424f72b7158c03afa2cb73309a06579dea4d9d"
   },
-  "metadataOnlyChild": false,
+  "metadataOnlyChild": true,
   "nativeAcceptance": {
     "enginePayload": "6dccbb01054e82411f73fb1d0157a9df5f1a2f27db4c33fa9e2e7d8b52e9c079",
     "receiptSHA256": "1404359e447ef784c1d36fe4b5424f72b7158c03afa2cb73309a06579dea4d9d",
@@ -37,53 +37,26 @@
   "compatibilityReason": "Retain existing immutable hashed files for clients already loading earlier Pages builds; no extra active asset or model download is introduced.",
   "sourceSelection": "Restore mobile HDR quality and recorded engine audio, and fix startup glare and BGM and corresponding Gateway updates.",
   "flightTextFrameLengthsVerified": true,
-  "publicationTransaction": {
-    "schema": 1,
-    "mode": "feature-with-required-receipt-finalization",
-    "finalizationRequired": true,
-    "repository": "t-omori-lab/t-omori-lab.github.io",
-    "ref": "refs/heads/main",
-    "baseCommit": "7b00225a9284c1a1c2f27b0068b6b08e4256e91e",
-    "rollbackTree": "32f4014a07dda8b9d9c78374dab4e560276ded21",
-    "rollbackMode": "normal-child-restoring-exact-preimage-tree",
-    "expiresAt": "2026-12-06T06:33:12Z",
-    "previousSuccessfulReceipt": {
-      "schema": 1,
-      "state": "success",
-      "environment": "github-pages",
-      "featureCommit": "4de3341ecb7767e3df4f2a62e49c70a3825c18bb",
-      "deploymentId": 8321123498,
-      "statusId": 24066072526,
-      "deployedAt": "2026-12-06T05:10:52Z",
-      "approvedSummary": "発進時の音声準備と走行中の描画を改善しました。",
-      "approvedTitle": "発進時の音声準備と走行中の描画を改善",
-      "approvedHighlights": [
-        "発進できないときに音ありで再試行、または音なしで開始できます。",
-        "走行序盤や高速区間の描画を改善しました。"
-      ],
-      "run": {
-        "id": 47611685616,
-        "status": "completed",
-        "conclusion": "success"
-      },
-      "actualProviderEvidenceSHA256": "8a860016e217423bb42da3bb74e39a32faec8392162162cabd51e2d8f5092afe"
-    }
-  },
   "latestUpdateDeployment": {
     "schema": 1,
-    "state": "awaiting-feature-success",
+    "state": "success",
     "environment": "github-pages",
-    "deploymentId": null,
-    "statusId": null,
-    "runtimeSource": "17f0f222a1f453a7b72231bbb6cca51d6826ba76",
-    "enginePayload": "6dccbb01054e82411f73fb1d0157a9df5f1a2f27db4c33fa9e2e7d8b52e9c079",
-    "plannedAt": "2026-12-06T06:18:12Z",
+    "featureCommit": "2b74978c9daf2526817869c1c897b0a275e7ef8b",
+    "deploymentId": 8321813480,
+    "statusId": 24068397129,
+    "deployedAt": "2026-12-06T06:21:07Z",
     "approvedSummary": "スマートフォンの起動・音声を修正し、HDRの画質設定を従来どおりに戻しました。",
     "approvedTitle": "起動と音声を修正、HDRの画質を復元",
     "approvedHighlights": [
       "描画準備が遅れたときの起動停止と、BGMが鳴らない問題を修正しました。",
       "HDRのAutoと手動画質の設定を復元し、音ありでは録音エンジン音の準備後に開始します。"
-    ]
+    ],
+    "run": {
+      "id": 47617332734,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "actualProviderEvidenceSHA256": "bec26521fbb1688219f84c9cbf1dd7f2f9e38e3f816898ad76ebe1e095eec268"
   },
   "files": [
     {
@@ -99,12 +72,12 @@
     {
       "path": "__next.__PAGE__.txt",
       "bytes": 4208,
-      "sha256": "ee9a603e83ab66c322e6bba377cff52253aa95b26d0b6c8d4ecf97c432d8c27b"
+      "sha256": "a2e9de41021390bc5cd5c4ee039698d1eb8b3814dcff0be51b53b9a19cda25a9"
     },
     {
       "path": "__next._full.txt",
       "bytes": 9213,
-      "sha256": "e6abc3b96e1b7a92b9bbd6d36435bcf1403bca21c0959ac921ae193b1ec2ad05"
+      "sha256": "3acd7b889a470219dd8c132e834bf4a451c79b334cdefda3bbe6275ed6e18cd7"
     },
     {
       "path": "__next._head.txt",
@@ -440,6 +413,11 @@
       "path": "_next/static/chunks/gateway-update-4abfc1446c39b069.js",
       "bytes": 17101,
       "sha256": "4abfc1446c39b06915628894c7be5a5848a251bb37648944232792c8e18a8197"
+    },
+    {
+      "path": "_next/static/chunks/gateway-update-515f4871b1f314fc.js",
+      "bytes": 17925,
+      "sha256": "515f4871b1f314fcf56492a9d61cfe6f471d9dcf473dc1c4152d0dcfd1807b5e"
     },
     {
       "path": "_next/static/chunks/gateway-update-522cac4fc69de648.js",
@@ -1987,6 +1965,11 @@
       "sha256": "38956638a9c53844806447c80467e9a5d2be517f5c72c5a0adc09ef848dd0f67"
     },
     {
+      "path": "illumi-drive/assets/durable-transport-DFsW9jWt-release-d2d2f2311d89.js",
+      "bytes": 91,
+      "sha256": "6c867c5a6d60401bed800f14e97e3248bf653b8ce072ec398007ceed4b0e4d8b"
+    },
+    {
       "path": "illumi-drive/assets/durable-transport-DFsW9jWt-release-d42c892d1d96.js",
       "bytes": 91,
       "sha256": "bd775ae60198bdb8028c05312ae6b9420f70d773029331cd43ce0e58be3d5614"
@@ -2427,6 +2410,11 @@
       "sha256": "06d96574c7f4444cebad800a7c06d8f46b7f4a33ef823a59caa6a1dc2e5bd483"
     },
     {
+      "path": "illumi-drive/assets/pages-XKQTJfT9-release-d2d2f2311d89.js",
+      "bytes": 5119,
+      "sha256": "44f02d93423c83c9430f39728ad436c21029e83a0c4c76c2412f9c11c0e281a4"
+    },
+    {
       "path": "illumi-drive/assets/pages-XKQTJfT9-release-d42c892d1d96.js",
       "bytes": 5119,
       "sha256": "30853969423eb1bb541ef52bc05fdbe931be93ddf8103d21254dfb7f84f5ebdc"
@@ -2755,6 +2743,11 @@
       "path": "illumi-drive/assets/pages-app-i6BpL9pD.css",
       "bytes": 511447,
       "sha256": "f78811301647702d7992ee7bf27d4aa74a3c0f06020a7e521d470eaee6af0afe"
+    },
+    {
+      "path": "illumi-drive/assets/pages-app-rJm0Ax3b-release-d2d2f2311d89.js",
+      "bytes": 733724,
+      "sha256": "0ba7d65dfb700416a42ebafbce747f35ad7751d2430e24790388107e6a736d51"
     },
     {
       "path": "illumi-drive/assets/pages-app-rJm0Ax3b-release-d42c892d1d96.js",
@@ -3187,6 +3180,11 @@
       "sha256": "bde12bd14b0dc74af15ffe264370e8d1a6ea725c2b77d4abec7ed63c02a7bc71"
     },
     {
+      "path": "illumi-drive/assets/renderer-rGlKZVr7-release-d2d2f2311d89.js",
+      "bytes": 4979916,
+      "sha256": "061331c98071b68c337ba8661f48358a5cffb6833bf682393362b1e6469376dd"
+    },
+    {
       "path": "illumi-drive/assets/renderer-rGlKZVr7-release-d42c892d1d96.js",
       "bytes": 4979916,
       "sha256": "aa1e57e8caa508d186ef7d6ccd570a634729f0f70f25d5a303db3b593de5c773"
@@ -3360,6 +3358,11 @@
       "path": "illumi-drive/assets/startup-progress-DjAcoP4L-release-78b498e20412.js",
       "bytes": 89905,
       "sha256": "edf3b4ca0e32b6a50986233a642557bf276e0146bd2cd31e00b70c95d398bbad"
+    },
+    {
+      "path": "illumi-drive/assets/startup-progress-DjWgPYKB-release-d2d2f2311d89.js",
+      "bytes": 93219,
+      "sha256": "27a4980734e6af67991abf100d6d027cad4a7d85619672ab2633511d3336c21a"
     },
     {
       "path": "illumi-drive/assets/startup-progress-DjWgPYKB-release-d42c892d1d96.js",
@@ -3739,7 +3742,7 @@
     {
       "path": "illumi-drive/index.html",
       "bytes": 16669,
-      "sha256": "fcc78838437f35d7968dcfeb9a0b3e0d1a96165a131b5cc834f7bc8beb97283e"
+      "sha256": "e406ec10f05869dea68203ec979e85197028036d087f1de3197c786960d39129"
     },
     {
       "path": "illumi-drive/licenses/astronomy-engine.txt",
@@ -3819,12 +3822,12 @@
     {
       "path": "illumi-drive/pages.html",
       "bytes": 16669,
-      "sha256": "fcc78838437f35d7968dcfeb9a0b3e0d1a96165a131b5cc834f7bc8beb97283e"
+      "sha256": "e406ec10f05869dea68203ec979e85197028036d087f1de3197c786960d39129"
     },
     {
       "path": "illumi-drive/release.json",
       "bytes": 346,
-      "sha256": "db11d2a836216bb3a2d162d4d647620caab0bb4ab8c6e6b4082d8e7ed4ce41ea"
+      "sha256": "77cc1c492f7ad5919fc5b3cc7179bfd069ae254a93fe1ee4aa56b39039e557e3"
     },
     {
       "path": "illumi-drive/textures/glass/arch-local-reflection.png",
@@ -3834,7 +3837,7 @@
     {
       "path": "illumi-drive/update-history.json",
       "bytes": 90258,
-      "sha256": "f5ee1c4c165901d606a79e09163e92197a147d4ba564da5765955d9807eb38d2"
+      "sha256": "4a760cf7ad21f80d38693b72abf2c19607f7a5f894ca7d71e3c8be1de751555b"
     },
     {
       "path": "illumi-drive-early-20260915/archive-preview.jpg",
@@ -4319,12 +4322,12 @@
     {
       "path": "index.html",
       "bytes": 33233,
-      "sha256": "3c58e2e2915f872862d4e7daa948349711411d3f4e9ab04d10d4c8cfbc956bc9"
+      "sha256": "cdb4ede071df7ae8323d11ce52cff80d126f23bd162b1fe48bf21f8e8004eb4e"
     },
     {
       "path": "index.txt",
       "bytes": 9213,
-      "sha256": "e6abc3b96e1b7a92b9bbd6d36435bcf1403bca21c0959ac921ae193b1ec2ad05"
+      "sha256": "3acd7b889a470219dd8c132e834bf4a451c79b334cdefda3bbe6275ed6e18cd7"
     },
     {
       "path": "migaq/_headers",
@@ -5022,6 +5025,6 @@
       "sha256": "9fc5e2b3c7f5669ad2d24071cffcf60f993416a48b6d5c9bd6e4219474acf52c"
     }
   ],
-  "deliveryFileCount": 987,
-  "deliveryRawBytes": 786600349
+  "deliveryFileCount": 993,
+  "deliveryRawBytes": 792430343
 }
