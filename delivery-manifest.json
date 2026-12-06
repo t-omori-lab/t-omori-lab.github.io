@@ -1,62 +1,88 @@
 {
   "schema": "public-game-delivery/1",
-  "preparedGameSource": "6d293fc97323fecb45bcdcb6dfbff01e6fde5294",
-  "runtimeSource": "17f0f222a1f453a7b72231bbb6cca51d6826ba76",
-  "preparedGamePayload": "6b43b8be850af162f1b0bd38c381d63078341f2c3f69d9e4cb27b20731654c6d",
-  "previousPreparedGamePayload": "526d56790763df91ca33150771a1c4b7cf32e46f42d8b1ec6ba5f080a571f6e9",
+  "preparedGameSource": "ec8f52e41f2542528507efea910e41021d1dddfb",
+  "runtimeSource": "6b83aec29f2283796b864e5fe569dee2be651f0c",
+  "preparedGamePayload": "10f38f97a12c60d83346d68c207f5bedf62c3d019ec0d52a1dee40ae0bd4be47",
+  "previousPreparedGamePayload": "6b43b8be850af162f1b0bd38c381d63078341f2c3f69d9e4cb27b20731654c6d",
   "previousGameRelease": {
     "label": "R62",
     "recordedAt": "2026-10-24T14:46:00.000Z",
     "publishedAt": "2026-10-25T00:44:21.000Z",
     "status": "published",
-    "updatedAt": "2026-12-06T06:18:12Z",
-    "revision": "R62-20261206T061812Z",
+    "updatedAt": "2026-12-06T06:21:07Z",
+    "revision": "R62-20261206T062107Z",
     "updateSummary": "スマートフォンの起動・音声を修正し、HDRの画質設定を従来どおりに戻しました。"
   },
   "metadataPublishedAt": "2026-10-25T00:44:21.000Z",
   "releaseLabel": "R62",
-  "parentGamePayload": "6dccbb01054e82411f73fb1d0157a9df5f1a2f27db4c33fa9e2e7d8b52e9c079",
-  "baselineCommit": "2b74978c9daf2526817869c1c897b0a275e7ef8b",
+  "parentGamePayload": "d6a6ce59b05d325dc30756aa58d0db8fef45b5aaac3eea8c727afd483eb3a32e",
+  "baselineCommit": "a6a85e34abbb34ae3f727f10cf0bebd4a2387fa7",
   "publication": true,
   "publicationAuthorized": true,
   "approvedOwnerPacket": {
-    "path": "work/frontdesk-requests/r62-muse-v2-release-preparation-20261206/ios-full-recovery/deploy-solo/START_RECEIPT.json",
-    "sha256": "1404359e447ef784c1d36fe4b5424f72b7158c03afa2cb73309a06579dea4d9d"
+    "path": "work/frontdesk-requests/r62-lightweight-release-20261206/solo/deploy-solo/START_RECEIPT.json",
+    "sha256": "e0d51ba15491bd528c883489a4be44bc35f9f4bdac8e0c66b0257eba117edb83"
   },
-  "metadataOnlyChild": true,
+  "metadataOnlyChild": false,
   "nativeAcceptance": {
-    "enginePayload": "6dccbb01054e82411f73fb1d0157a9df5f1a2f27db4c33fa9e2e7d8b52e9c079",
-    "receiptSHA256": "1404359e447ef784c1d36fe4b5424f72b7158c03afa2cb73309a06579dea4d9d",
+    "enginePayload": "d6a6ce59b05d325dc30756aa58d0db8fef45b5aaac3eea8c727afd483eb3a32e",
+    "receiptSHA256": "e0d51ba15491bd528c883489a4be44bc35f9f4bdac8e0c66b0257eba117edb83",
     "kind": "owner-native-verification-after-publication",
     "newDeviceTests": false,
     "actualNativeAccepted": false,
-    "nativeLimits": "The reproduced startup glitches and audio paths passed desktop browser testing; final physical iPhone verification is pending."
+    "nativeLimits": "Desktop Chrome journey and WebKit/Chrome asset fallback passed; physical iPhone and active HDR measurement remain unverified."
   },
   "syntheticFixture": false,
   "forwardImmutableCacheRetained": true,
   "compatibilityReason": "Retain existing immutable hashed files for clients already loading earlier Pages builds; no extra active asset or model download is introduced.",
-  "sourceSelection": "Restore mobile HDR quality and recorded engine audio, and fix startup glare and BGM and corresponding Gateway updates.",
+  "sourceSelection": "Lossless same-origin startup and vehicle transfer for compatible browsers, gzip fallback, and matching Gateway release text.",
   "flightTextFrameLengthsVerified": true,
+  "publicationTransaction": {
+    "schema": 1,
+    "mode": "feature-with-required-receipt-finalization",
+    "finalizationRequired": true,
+    "repository": "t-omori-lab/t-omori-lab.github.io",
+    "ref": "refs/heads/main",
+    "baseCommit": "a6a85e34abbb34ae3f727f10cf0bebd4a2387fa7",
+    "rollbackTree": "459bf6627d18c95e02900fca41f672b735ca6d2a",
+    "rollbackMode": "normal-child-restoring-exact-preimage-tree",
+    "expiresAt": "2026-12-06T07:59:09Z",
+    "previousSuccessfulReceipt": {
+      "schema": 1,
+      "state": "success",
+      "environment": "github-pages",
+      "featureCommit": "2b74978c9daf2526817869c1c897b0a275e7ef8b",
+      "deploymentId": 8321813480,
+      "statusId": 24068397129,
+      "deployedAt": "2026-12-06T06:21:07Z",
+      "approvedSummary": "スマートフォンの起動・音声を修正し、HDRの画質設定を従来どおりに戻しました。",
+      "approvedTitle": "起動と音声を修正、HDRの画質を復元",
+      "approvedHighlights": [
+        "描画準備が遅れたときの起動停止と、BGMが鳴らない問題を修正しました。",
+        "HDRのAutoと手動画質の設定を復元し、音ありでは録音エンジン音の準備後に開始します。"
+      ],
+      "run": {
+        "id": 47617332734,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      "actualProviderEvidenceSHA256": "bec26521fbb1688219f84c9cbf1dd7f2f9e38e3f816898ad76ebe1e095eec268"
+    }
+  },
   "latestUpdateDeployment": {
     "schema": 1,
-    "state": "success",
+    "state": "awaiting-feature-success",
     "environment": "github-pages",
-    "featureCommit": "2b74978c9daf2526817869c1c897b0a275e7ef8b",
-    "deploymentId": 8321813480,
-    "statusId": 24068397129,
-    "deployedAt": "2026-12-06T06:21:07Z",
-    "approvedSummary": "スマートフォンの起動・音声を修正し、HDRの画質設定を従来どおりに戻しました。",
-    "approvedTitle": "起動と音声を修正、HDRの画質を復元",
+    "deploymentId": null,
+    "statusId": null,
+    "runtimeSource": "6b83aec29f2283796b864e5fe569dee2be651f0c",
+    "enginePayload": "d6a6ce59b05d325dc30756aa58d0db8fef45b5aaac3eea8c727afd483eb3a32e",
+    "plannedAt": "2026-12-06T07:44:09Z",
+    "approvedSummary": "対応ブラウザで初回ロードを軽量化。",
+    "approvedTitle": "初回ロードの転送量を削減",
     "approvedHighlights": [
-      "描画準備が遅れたときの起動停止と、BGMが鳴らない問題を修正しました。",
-      "HDRのAutoと手動画質の設定を復元し、音ありでは録音エンジン音の準備後に開始します。"
-    ],
-    "run": {
-      "id": 47617332734,
-      "status": "completed",
-      "conclusion": "success"
-    },
-    "actualProviderEvidenceSHA256": "bec26521fbb1688219f84c9cbf1dd7f2f9e38e3f816898ad76ebe1e095eec268"
+      "起動データと車体の転送量を削減"
+    ]
   },
   "files": [
     {
@@ -71,13 +97,13 @@
     },
     {
       "path": "__next.__PAGE__.txt",
-      "bytes": 4208,
-      "sha256": "a2e9de41021390bc5cd5c4ee039698d1eb8b3814dcff0be51b53b9a19cda25a9"
+      "bytes": 4148,
+      "sha256": "517f03195aa1ecf128cf2adb1ef4f981bfc9840301368de87f785182194f21e0"
     },
     {
       "path": "__next._full.txt",
-      "bytes": 9213,
-      "sha256": "3acd7b889a470219dd8c132e834bf4a451c79b334cdefda3bbe6275ed6e18cd7"
+      "bytes": 9153,
+      "sha256": "6aadeb88459ad58baa64d1a3dbc4efc56fe31a1065840e48b7776d2df9c2bec4"
     },
     {
       "path": "__next._head.txt",
@@ -338,6 +364,11 @@
       "path": "_next/static/chunks/gateway-update-095d960ddb362292.js",
       "bytes": 17131,
       "sha256": "095d960ddb362292fabb8d63d681998a7deab079ac51bef6e643d8db6ba336e8"
+    },
+    {
+      "path": "_next/static/chunks/gateway-update-09788669f83affc8.js",
+      "bytes": 17865,
+      "sha256": "09788669f83affc861602791e0314776ce83c636d073e0b44da80ab39b520867"
     },
     {
       "path": "_next/static/chunks/gateway-update-0cb53aa3c7d02263.js",
@@ -2035,6 +2066,11 @@
       "sha256": "f59ba8eb9b6d70c5202bc4fadfb1a5a6ffb9d7996b305ee9d4a11083c8995fea"
     },
     {
+      "path": "illumi-drive/assets/durable-transport-RTLY3TRi-release-86bd678c1280.js",
+      "bytes": 91,
+      "sha256": "83dfb8c62b1679681342ea2ffdd89446d9f7c4d5af094e80104c87dcda03ef8b"
+    },
+    {
       "path": "illumi-drive/assets/durable-transport-RaMSV1_Q-release-4a9e66033909.js",
       "bytes": 91,
       "sha256": "c84f12b621578fef664413fd98e6b8332819f2cdc9d78d951489e6f086f64d83"
@@ -2390,6 +2426,11 @@
       "sha256": "bf4eefe6178a2339522aef8cb133f63289bb5c7a408752e8af27e394e9518a2e"
     },
     {
+      "path": "illumi-drive/assets/pages-Eho5_qUD-release-86bd678c1280.js",
+      "bytes": 5119,
+      "sha256": "add1cdd62e12a7aa88a503ad427dc585ab4197fb56f5b612506fe1477ebabaee"
+    },
+    {
       "path": "illumi-drive/assets/pages-Qq3BBJPU-release-6bc357a1dca6.js",
       "bytes": 5119,
       "sha256": "7dd501ab8fe4daf71c9f3743c7928cd3d371ae159064d1e72f6716bc3f75d437"
@@ -2690,6 +2731,11 @@
       "sha256": "c772f0bd2aeffd1371fb7ae104f108ce3fe8b0f24a11ca151beb886f55f0e48d"
     },
     {
+      "path": "illumi-drive/assets/pages-app-DyuUxnQf-release-86bd678c1280.js",
+      "bytes": 733444,
+      "sha256": "e804c07dfa21b3183c4917b5148ca4e29ca35dadeb8406307aaa4c77fa447246"
+    },
+    {
       "path": "illumi-drive/assets/pages-app-Dz7tIkZR-release-428bb92c3cc9.js",
       "bytes": 696439,
       "sha256": "430b78cc4453ce678cfdac8cf852d40a394c1f796ae17253a31e9184ce282fa5"
@@ -2970,6 +3016,11 @@
       "sha256": "4e796d39a48375204f2aaa217a3f31428e43272466d205c9d80688f13cbb56d6"
     },
     {
+      "path": "illumi-drive/assets/renderer-CbTuFxMZ-release-86bd678c1280.js",
+      "bytes": 4981639,
+      "sha256": "b91e4fc1fce9c5b31f042200b4ceb2abd1aa93608a627d500fd079a66ecc0b69"
+    },
+    {
       "path": "illumi-drive/assets/renderer-CeKWmJU8.js",
       "bytes": 4956913,
       "sha256": "b0886b92ebd81941bed6c38ae0117a369a1c08210bcc16f51a38747a7630248b"
@@ -3248,6 +3299,11 @@
       "path": "illumi-drive/assets/startup-progress-BPnB0fFi-release-b8b542f5db2a.js",
       "bytes": 93128,
       "sha256": "cea51b642aea3bd5facbd430a7dbc3ce780c94bd3e8abdcd7c9d8c7b1a68061b"
+    },
+    {
+      "path": "illumi-drive/assets/startup-progress-Ba5AX3WQ-release-86bd678c1280.js",
+      "bytes": 93219,
+      "sha256": "82321df829d1ad64f9074ed7e99fe63f4d18155e186d4d663895ec2b870a5082"
     },
     {
       "path": "illumi-drive/assets/startup-progress-BhNorhXz-release-a8ec5491c4a6.js",
@@ -3695,6 +3751,16 @@
       "sha256": "386a6a95dcc0a6646bf667d40bdfa26d7342827fce0c8f031777489010f46d4f"
     },
     {
+      "path": "illumi-drive/compressed/meshy-blue-final-body-collar-v1-b9de8fac0b10.glb.br",
+      "bytes": 3322419,
+      "sha256": "6049009fd09430481d83763efd6be445a3ebb192c62bbc2fbc3b86e052c5f37f"
+    },
+    {
+      "path": "illumi-drive/compressed/startup-static-v1-389c8d60a21f.bin.br",
+      "bytes": 4564479,
+      "sha256": "c9a11112492282d0a7a589a67260880e4781756cd26020c02500e5a6a7d6155c"
+    },
+    {
       "path": "illumi-drive/credits.html",
       "bytes": 4040,
       "sha256": "26bfaa14fcab34c74f62614a5441e1ebb23dd6aaeebcb72d28fc9e854a7ed7e4"
@@ -3741,8 +3807,8 @@
     },
     {
       "path": "illumi-drive/index.html",
-      "bytes": 16669,
-      "sha256": "e406ec10f05869dea68203ec979e85197028036d087f1de3197c786960d39129"
+      "bytes": 17083,
+      "sha256": "73b45456c363598bf9c7a005398a773c87c8fbae51662fc1a5dc7db279263575"
     },
     {
       "path": "illumi-drive/licenses/astronomy-engine.txt",
@@ -3821,13 +3887,13 @@
     },
     {
       "path": "illumi-drive/pages.html",
-      "bytes": 16669,
-      "sha256": "e406ec10f05869dea68203ec979e85197028036d087f1de3197c786960d39129"
+      "bytes": 17083,
+      "sha256": "73b45456c363598bf9c7a005398a773c87c8fbae51662fc1a5dc7db279263575"
     },
     {
       "path": "illumi-drive/release.json",
-      "bytes": 346,
-      "sha256": "77cc1c492f7ad5919fc5b3cc7179bfd069ae254a93fe1ee4aa56b39039e557e3"
+      "bytes": 286,
+      "sha256": "045a8c38534e58a5f257beec0c60904315ea69c71e6cb4832aa4bb4fb86261e6"
     },
     {
       "path": "illumi-drive/textures/glass/arch-local-reflection.png",
@@ -3836,8 +3902,8 @@
     },
     {
       "path": "illumi-drive/update-history.json",
-      "bytes": 90258,
-      "sha256": "4a760cf7ad21f80d38693b72abf2c19607f7a5f894ca7d71e3c8be1de751555b"
+      "bytes": 90038,
+      "sha256": "1fb74d126a03fe7d2b35b3679fc7536c28198d104212ec8a389c2b07bd40423a"
     },
     {
       "path": "illumi-drive-early-20260915/archive-preview.jpg",
@@ -4321,13 +4387,13 @@
     },
     {
       "path": "index.html",
-      "bytes": 33233,
-      "sha256": "cdb4ede071df7ae8323d11ce52cff80d126f23bd162b1fe48bf21f8e8004eb4e"
+      "bytes": 33053,
+      "sha256": "4358b7c7bd0d03f82a4b8c2f19662a631207c92ac88c2542ba12229a41f5ab27"
     },
     {
       "path": "index.txt",
-      "bytes": 9213,
-      "sha256": "3acd7b889a470219dd8c132e834bf4a451c79b334cdefda3bbe6275ed6e18cd7"
+      "bytes": 9153,
+      "sha256": "6aadeb88459ad58baa64d1a3dbc4efc56fe31a1065840e48b7776d2df9c2bec4"
     },
     {
       "path": "migaq/_headers",
@@ -5025,6 +5091,6 @@
       "sha256": "9fc5e2b3c7f5669ad2d24071cffcf60f993416a48b6d5c9bd6e4219474acf52c"
     }
   ],
-  "deliveryFileCount": 993,
-  "deliveryRawBytes": 792430343
+  "deliveryFileCount": 1001,
+  "deliveryRawBytes": 806148806
 }
